@@ -1,11 +1,13 @@
 cask "ebb" do
-  version "0.1.0"
-  sha256 "419961b08f67109dd112d6a9d6f3c52a87bfc9531fba40da29efa9abdf06670c"
+  version "0.2.0"
+  sha256 "6b472e3df3c6eef3ce133db40359b0d3d9a646d36a37b814290826a602372fb3"
 
   url "https://github.com/kaiyao7572-creator/ebb/releases/download/v#{version}/Ebb.dmg"
   name "Ebb"
   desc "Calm, fast music player with synced lyrics and themes"
   homepage "https://kaiyao7572-creator.github.io/ebb/"
+
+  auto_updates true
 
   app "Ebb.app"
 
